@@ -40,7 +40,7 @@ ASSOCIATION_METHOD = "hungarian"
 DATA_ASSOCIATION_METHOD = ASSOCIATION_METHOD  # Alias for consistency
 
 # Gating / association
-GATING_DIST = 1.0   # m (base gating distance)
+GATING_DIST = 0.38   # m (base gating distance)
 MAX_AGE     = 60    # frames sans asso avant suppression
 ADAPTIVE_GATING = True  # Use adaptive gating based on track uncertainty
 
